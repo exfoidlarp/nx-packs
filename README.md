@@ -1,8 +1,8 @@
 # NX packs
 
-30 PvP resource packs for Minecraft Java 1.21.11. Import [NX-Packs.mrpack](NX-Packs.mrpack) into a Modrinth-compatible launcher or use the individual project links below. Enable your chosen packs in Minecraft. NX reads [index.json](index.json) for individual styles.
+49 PvP resource packs for Minecraft Java 1.21.11. Import [NX-Packs.mrpack](NX-Packs.mrpack) into a Modrinth-compatible launcher or use the individual project links below. Enable your chosen packs in Minecraft. NX reads [index.json](index.json) for individual styles.
 
-The collection downloads the original releases from Modrinth. Each pack retains its own license. Download counts are a snapshot from December 20, 2026.
+The collection downloads the original releases from Modrinth. Each pack retains its own license. Download counts are snapshots from December 20 and 25, 2026.
 
 Pack | Creator | Downloads | License
 ---|---|---:|---
@@ -36,3 +36,22 @@ Pack | Creator | Downloads | License
 [Matralys 16x](https://modrinth.com/resourcepack/matralys-16x) | FIRESTAR09_10 | 56,292 | LicenseRef-All-Rights-Reserved
 [FlameFrags SMP](https://modrinth.com/resourcepack/flamefrags-smp-overlay) | SwiftMC_ | 55,022 | LicenseRef-All-Rights-Reserved
 [Smooth PvP](https://modrinth.com/resourcepack/pvp-smooth) | BibekTheLegend | 52,988 | LicenseRef-All-Rights-Reserved
+[Apex PvP](https://modrinth.com/resourcepack/apex-pvp) | sniffercraft34 | 47,523 | MIT
+[AsaThorr PvP](https://modrinth.com/resourcepack/asathorrs-pvp-resource-pack) | AsaThorr | 48,674 | LicenseRef-All-Rights-Reserved
+[Swight](https://modrinth.com/resourcepack/axe-pvp-texure-pack) | KhayHank | 247,545 | GPL-3.0-or-later
+[Black n White Texturepack](https://modrinth.com/resourcepack/black-n-white-texturepack) | FIRESTAR09_10 | 28,667 | MIT
+[CPvP Strawberry Pack](https://modrinth.com/resourcepack/cpvp-strawberry-pack) | RamSticks | 28,778 | LicenseRef-All-Rights-Reserved
+[Crystal PvP Tweaks](https://modrinth.com/resourcepack/crystal-pvp-tweaks) | Gamdev4 | 155,872 | CC-BY-NC-SA-4.0
+[depressed crystal pvp](https://modrinth.com/resourcepack/depressed-crystal-pvp) | Upwqrd | 46,799 | LicenseRef-All-Rights-Reserved
+[Diamond SMP PvP Default](https://modrinth.com/resourcepack/diamond-smp-pvp-default-texturepack) | DingleEU | 181,327 | LicenseRef-All-Rights-Reserved
+[Diamond SMP - Optimized](https://modrinth.com/resourcepack/diamondsmp-optimized) | kosely | 45,079 | LicenseRef-All-Rights-Reserved
+[Mint CPVP Pack](https://modrinth.com/resourcepack/mint-cpvp) | flezzy | 31,462 | LicenseRef-All-Rights-Reserved
+[PvP Basics](https://modrinth.com/resourcepack/pvp-basics) | SPECTRR3 | 257,521 | MIT
+[PvP Fundamentals](https://modrinth.com/resourcepack/pvp-fundamentals) | FIRESTAR09_10 | 76,917 | MIT
+[RGB PvP](https://modrinth.com/resourcepack/rgb-pvp) | CapTommy | 51,082 | MIT
+[Sakura](https://modrinth.com/resourcepack/sakuracpvp) | Upwqrd | 41,359 | LicenseRef-All-Rights-Reserved
+[Ultimate Smooth FPS Booster](https://modrinth.com/resourcepack/smooth-pvp-pack) | Own_Studio | 46,821 | LicenseRef-All-Rights-Reserved
+[Smooth SMP pack](https://modrinth.com/resourcepack/smooth-smp-pack) | GAMER_TIGE99 | 81,867 | MIT
+[Smooth Vanilla CPVP](https://modrinth.com/resourcepack/smooth-vanilla-cpvp) | O3kar | 49,747 | Apache-2.0
+[vanilla pvp](https://modrinth.com/resourcepack/vanilla-pvp-textures) | lighteffects | 55,874 | MIT
+[White And Black CPVP Pack](https://modrinth.com/resourcepack/white-and-black-cpvp-pack) | yxusuf05 | 37,230 | CC-BY-4.0
